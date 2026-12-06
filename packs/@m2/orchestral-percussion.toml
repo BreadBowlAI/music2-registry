@@ -1,0 +1,7 @@
+name = "@m2/orchestral-percussion"
+repository = "https://github.com/BreadBowlAI/music2-packs"
+
+[[versions]]
+version = "0.1.0"
+hash = "sha256:6304af71e8e22140761826385ec6600f148d0e5ee76e1e1577a98ef285791169"
+source = "https://github.com/BreadBowlAI/music2-packs/releases/download/orchestral-percussion-0.1.0/orchestral-percussion-0.1.0.tar.gz"

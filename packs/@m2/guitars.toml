@@ -1,0 +1,7 @@
+name = "@m2/guitars"
+repository = "https://github.com/BreadBowlAI/music2-packs"
+
+[[versions]]
+version = "0.1.0"
+hash = "sha256:9285812f23549f714b79b4d6f86d8c3fce97c6170eccb8cdcaafb2670dc304d2"
+source = "https://github.com/BreadBowlAI/music2-packs/releases/download/guitars-0.1.0/guitars-0.1.0.tar.gz"

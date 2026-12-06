@@ -1,0 +1,7 @@
+name = "@m2/strings"
+repository = "https://github.com/BreadBowlAI/music2-packs"
+
+[[versions]]
+version = "0.1.0"
+hash = "sha256:d0db523dabe7351f0b1bf07df6e0f2036e7987cae1f41c24e8f57cd62f7d308d"
+source = "https://github.com/BreadBowlAI/music2-packs/releases/download/strings-0.1.0/strings-0.1.0.tar.gz"
