@@ -1,0 +1,7 @@
+name = "@m2/basses"
+repository = "https://github.com/BreadBowlAI/music2-packs"
+
+[[versions]]
+version = "0.1.0"
+hash = "sha256:23845b8bfd27e5db5969eb8e144d08c728170d90b59864af9a99e40741a439fd"
+source = "https://github.com/BreadBowlAI/music2-packs/releases/download/basses-0.1.0/basses-0.1.0.tar.gz"

@@ -1,0 +1,7 @@
+name = "@m2/classic-keys"
+repository = "https://github.com/BreadBowlAI/music2-packs"
+
+[[versions]]
+version = "0.1.0"
+hash = "sha256:ccf6a78038e2fecee0c70830b9a22023a6e52bacbe342769d1851ba1057321ef"
+source = "https://github.com/BreadBowlAI/music2-packs/releases/download/classic-keys-0.1.0/classic-keys-0.1.0.tar.gz"

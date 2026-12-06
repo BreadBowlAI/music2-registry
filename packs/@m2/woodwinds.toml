@@ -1,0 +1,7 @@
+name = "@m2/woodwinds"
+repository = "https://github.com/BreadBowlAI/music2-packs"
+
+[[versions]]
+version = "0.1.0"
+hash = "sha256:a4098341b3805cdf1674c4041bd85e05238a926fced5f1ecbe8e069eaa2e1f72"
+source = "https://github.com/BreadBowlAI/music2-packs/releases/download/woodwinds-0.1.0/woodwinds-0.1.0.tar.gz"

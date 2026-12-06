@@ -1,0 +1,7 @@
+name = "@m2/world"
+repository = "https://github.com/BreadBowlAI/music2-packs"
+
+[[versions]]
+version = "0.1.0"
+hash = "sha256:7ae2509991aba9d2ab9e724202551142690a50a38d417691adb0c7bba9ba841c"
+source = "https://github.com/BreadBowlAI/music2-packs/releases/download/world-0.1.0/world-0.1.0.tar.gz"

@@ -1,0 +1,7 @@
+name = "@m2/hollow-body-guitars"
+repository = "https://github.com/BreadBowlAI/music2-packs"
+
+[[versions]]
+version = "0.1.0"
+hash = "sha256:581cf97c88ec23e3a2187811be4095896562065ee528382b256e6c76e5f16d03"
+source = "https://github.com/BreadBowlAI/music2-packs/releases/download/hollow-body-guitars-0.1.0/hollow-body-guitars-0.1.0.tar.gz"

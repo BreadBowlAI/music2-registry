@@ -1,0 +1,7 @@
+name = "@m2/grand-piano"
+repository = "https://github.com/BreadBowlAI/music2-packs"
+
+[[versions]]
+version = "0.1.0"
+hash = "sha256:5824814e539270c82d6d1d27fa7b55ab005e4cc84c9d0b8ceebbc1e2f9201171"
+source = "https://github.com/BreadBowlAI/music2-packs/releases/download/grand-piano-0.1.0/grand-piano-0.1.0.tar.gz"

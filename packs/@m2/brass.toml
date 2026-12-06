@@ -1,0 +1,7 @@
+name = "@m2/brass"
+repository = "https://github.com/BreadBowlAI/music2-packs"
+
+[[versions]]
+version = "0.1.0"
+hash = "sha256:6c9b9590a48ad896440ac2d2e9e068fe497d913abb33da826b92236d5895bba0"
+source = "https://github.com/BreadBowlAI/music2-packs/releases/download/brass-0.1.0/brass-0.1.0.tar.gz"

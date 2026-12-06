@@ -1,0 +1,7 @@
+name = "@m2/mallets"
+repository = "https://github.com/BreadBowlAI/music2-packs"
+
+[[versions]]
+version = "0.1.0"
+hash = "sha256:05cb8a5d4ed7a2b0b8b698b8bdda50769751fe1518a2e4078aa83c25251d27ba"
+source = "https://github.com/BreadBowlAI/music2-packs/releases/download/mallets-0.1.0/mallets-0.1.0.tar.gz"
