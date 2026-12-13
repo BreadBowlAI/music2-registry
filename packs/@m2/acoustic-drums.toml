@@ -1,0 +1,7 @@
+name = "@m2/acoustic-drums"
+repository = "https://github.com/BreadBowlAI/music2-packs"
+
+[[versions]]
+version = "0.1.0"
+hash = "sha256:a778186f71bcd6cb3b60ce14cfaf2496ecdc38f854d63cbbea81976fcb0cba59"
+source = "https://github.com/BreadBowlAI/music2-packs/releases/download/acoustic-drums-0.1.0/acoustic-drums-0.1.0.tar.gz"
